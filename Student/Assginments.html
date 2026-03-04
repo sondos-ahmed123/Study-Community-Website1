@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Assignments</title>
+ <script src="https://cdn.tailwindcss.com"></script>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="master.css">
+
+</head>
+<body>
+
+     <header>
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="font-bold text-xl">Student Dashboard</h1>
+            <div class="flex items-center gap-2">
+                     <p id="NameOfStudent">welcome back</p>
+                     <img class="h-15 w-15" src="../Images/pngtree-tiger-head-logo-design-png-image_13517862.png" alt="">
+            </div>
+        </div>
+
+        <nav class="bg-white shadow-sm">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex space-x-8 text-gray-600 font-medium">
+       <div class="flex flex-wrap gap-4 text-gray-600 font-medium text-sm sm:text-base">
+                <a href="StudentDashboard.html" class="hover:text-blue-600">Home</a>
+                <a href="q&a.html" class="hover:text-blue-600">Q&A Forum</a>
+                <a href="Assginments.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Assignments</a>
+                <a href="favorites.html" class="hover:text-blue-600">Favorites</a>
+                <a href="Ratings.html" class="hover:text-blue-600">Ratings</a>
+            </div>
+            <a href="../index.html" class="bg-blue-700 rounded-lg text-white p-1">LogOut</a>
+            </div>
+        </nav>
+
+   </header>
+
+    <section id="assignments" class="max-w-xl mx-auto bg-white p-6 rounded-lg shadow mt-10">
+        <h2 class="text-blue-600 text-xl font-semibold mb-4">Math Assignment</h2>
+        <p>What is the difference between HTML and CSS?</p>
+
+        <form id="myForm">
+            <textarea class="w-full p-3 border rounded mb-4" id="answer" placeholder="Write your answer here..."></textarea>
+            <button  class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+        
+        <h3>Your Answer:</h3>
+        <p  id="showAnswer"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

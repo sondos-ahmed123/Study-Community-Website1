@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <title>Instructor Dashboard</title>
+      <link rel="stylesheet" href="Instructor.css">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.1/css/all.css">
+  </head>
+  <body>
+       <div class="header flex justify-between mb-5 items-center">
+          <div class="flex items-center gap-2">
+             <i class="fa-solid fa-house"></i>
+             <h2>Instructor Dashboard</h2>
+          </div>
+          <div>
+                    <button onclick="openAssignment()">Create Assignment</button>
+         <a href="../index.html" class="bg-blue-700 rounded-lg text-white py-2 px-3">LogOut</a>
+          </div>
+ 
+       </div>
+    
+       <input type="file" id="assignmentFile" multiple style="display:none" onchange="handleFiles(event)">
+       </div>
+
+      <div class="stats flex gap-5 w-full">
+            <div class="card p-4 w-1/2">
+              <h3 class="flex items-center justify-between">
+                  <span class="flex items-center gap-2">
+                     Total Students
+                     <i class="fa-solid fa-users"></i>
+                   </span>
+               </h3>
+               <p id="studentsCount">85</p>
+           </div>
+
+           <div class="card p-4 w-1/2">
+               <h3 class="flex items-center justify-between">
+                   <span class="flex items-center gap-2">
+                     Active Courses
+                     <i class="fa-solid fa-book-open"></i>
+                   </span>
+               </h3>
+               <p>3</p>
+           </div>
+       </div>
+     </div>
+
+       <div class="main">
+            <div class="left">
+                <div class="card">
+                <h3>My Courses</h3>
+              <div class="course">
+                   <div>
+                     <b>Advanced Mathematics</b>
+                     <p>28 students • 12 assignments</p>
+                   </div>
+                   <button onclick="toggleManage()">Manage</button>
+               </div>
+
+             <div id="manageBox" class="manage">
+
+             <h4 style="margin-bottom:10px;">Remove Students</h4>
+             <div class="item">Ahmed <span onclick="removeItem(this)">Remove</span></div>
+             <div class="item">Nourhan <span onclick="removeItem(this)">Remove</span></div>
+
+             <hr style="margin:15px 0;">
+
+             <h4 style="margin-bottom:10px;">Remove Assignments</h4>
+             <div class="item">Homework 1 <span onclick="removeItem(this)">Remove</span></div>
+             <div class="item">Quiz 2 <span onclick="removeItem(this)">Remove</span></div>
+          </div>
+       </div>
+
+        <div class="card">
+            <h3>Recent Submissions</h3>
+
+            <div class="submission">
+                <div>
+                    <b>Alex Johnson</b>
+                    <p>Math Problem Set 5</p>
+                </div>
+                <button onclick="openGrade(this)">Grade Now</button>
+            </div>
+
+            <div class="submission">
+                <div>
+                    <b>Sarah Williams</b>
+                    <p>Physics Lab Report</p>
+                </div>
+                <span class="graded">95%</span>
+            </div>
+
+        </div>
+
+        </div>
+
+       <div class="right">
+           <div class="card">
+             <h3>Quick Actions</h3>
+             <button onclick="openAssignment()">Create Assignment</button>
+             <div id="uploadedFiles" style="margin-top:15px;"></div>
+             <button>View Analytics</button>
+             <button>Send Reminder</button>
+           </div>
+       </div>
+
+       </div>
+
+       <div class="modal" id="gradeModal">
+          <div class="modal-content">
+             <h3>Enter Grade</h3>
+             <input type="number" id="gradeInput" min="0" max="100">
+               <div class="modal-buttons">
+                 <button onclick="submitGrade()">Submit</button>
+                 <button onclick="closeGrade()">Cancel</button>
+               </div>
+           </div>
+       </div>
+ 
+       <div class="modal" id="assignmentModal">
+           <div class="modal-content">
+             <h3>Create Assignment</h3>
+             <input type="text" id="assignmentName" placeholder="File Name">
+             <input type="file" id="hiddenFileInput" style="display:none" multiple>
+
+               <div class="modal-buttons">
+                 <button onclick="triggerFile()">Add File</button>
+                 <button onclick="saveAssignment()">Submit</button>
+                 <button onclick="closeAssignment()">Cancel</button>
+               </div>
+           </div>
+       </div>
+       <script src="Instructor.js"></script>
+   </body>
+</html>

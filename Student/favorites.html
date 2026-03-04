@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Favorites</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="master.css">
+    
+</head>
+<body>
+
+   <header>
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="font-bold text-xl">Student Dashboard</h1>
+            <div class="flex items-center gap-2">
+                     <p id="NameOfStudent">welcome back</p>
+                     <img class="h-15 w-15" src="../Images/pngtree-tiger-head-logo-design-png-image_13517862.png" alt="">
+            </div>
+        </div>
+
+        <nav class="bg-white shadow-sm">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex space-x-8 text-gray-600 font-medium">
+             <div class="flex flex-wrap gap-4 text-gray-600 font-medium text-sm sm:text-base">
+                <a href="StudentDashboard.html" class="hover:text-blue-600">Home</a>
+                <a href="q&a.html" class="hover:text-blue-600">Q&A Forum</a>
+                <a href="Assginments.html" class="hover:text-blue-600">Assignments</a>
+                <a href="favorites.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Favorites</a>
+                <a href="Ratings.html" class="hover:text-blue-600">Ratings</a>
+            </div>
+                  <a href="../index.html" class="bg-blue-700 rounded-lg text-white p-1">LogOut</a>
+            </div>
+        </nav>
+
+   </header>
+
+    <section id="favorites" class="assignment-container">
+        <h2>Favorite Subjects</h2>
+        
+        <ul id="subjectList">
+            
+        </ul>
+
+        <select id="subjectInput" style="width: 100%; padding: 10px; margin: 10px 0; border: 2px solid #cbd5e0; border-radius: 5px;">
+            <option value="" disabled selected>-- Select a Subject --</option>
+            <option value="Computer Architecture">Computer Architecture</option>
+            <option value="Network Security">Network Security</option>
+            <option value="Artificial Intelligence">Artificial Intelligence</option>
+            <option value="Cloud Computing">Cloud Computing</option>
+            <option value="Operating Systems">Operating Systems</option>
+        </select>
+        
+        <button id="addBtn"  class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">Add to List</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

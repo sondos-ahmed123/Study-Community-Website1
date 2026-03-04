@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supervisor Dashboard</title>
+          <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="supervisor.css" />
+
+  </head>
+  <body>
+    <header>
+
+
+
+           <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="font-bold text-xl">Supervisor Dashboard</h1>
+            <div class="flex items-center gap-2">
+                     <p id="NameOfStudent">welcome back</p>
+                   
+            </div>
+        </div>
+<nav class="bg-white shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex space-x-8 text-gray-600 font-medium">
+    
+    <button class="tab-btn hover:text-blue-600" onclick="showSection('Studentssec', this)">
+      Student Activity
+    </button>
+
+    <button class="tab-btn hover:text-blue-600" onclick="showSection('Instructorssec', this)">
+      Instructor Activity
+    </button>
+
+    <button class="tab-btn hover:text-blue-600" onclick="showSection('coursessec', this)">
+      Course Overview
+    </button>
+          <a href="../index.html" class="bg-blue-700 rounded-lg text-white p-1">LogOut</a>
+
+  </div>
+</nav>
+
+   </header>
+   
+
+    <section id="Studentssec" style="display: none" >
+      <h2>Students Overview</h2>
+    </section>
+
+    <section id="Instructorssec" style="display: none">
+      <h2>Instructors Overview</h2>
+      <button id="addInstructorBtn">Add Instructor</button>
+      <form id="addInstructorForm" style="display: none">
+        <input
+          type="email"
+          id="newInstructorEmail"
+          placeholder="Instructor Email"
+          required
+        />
+        <input
+          type="password"
+          id="newInstructorPass"
+          placeholder="Password"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="coursessec" style="display: none">
+      <h2>Courses Overview</h2>
+    </section>
+
+    <script src="supervisor (1).js"></script>
+  </body>
+</html>

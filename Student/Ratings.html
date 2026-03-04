@@ -1,0 +1,96 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>ٌRatings-StudyCommunity</title>
+</head>
+<body >
+             <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="font-bold text-xl">Student Dashboard</h1>
+                    <div class="flex items-center gap-2">
+                        <p id="NameOfStudent">welcome back</p>
+                <img class="h-15 w-15" src="../Images/pngtree-tiger-head-logo-design-png-image_13517862.png" alt="">
+        </div>
+           </div>
+  <nav class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex space-x-8 text-gray-600 font-medium">
+      <div class="flex flex-wrap gap-4 text-gray-600 font-medium text-sm sm:text-base">
+                <a href="StudentDashboard.html" class="hover:text-blue-600">Home</a>
+                <a href="q&a.html" class="hover:text-blue-600">Q&A Forum</a>
+                <a href="Assginments.html" class="hover:text-blue-600">Assignments</a>
+                <a href="favorites.html" class="hover:text-blue-600">Favorites</a>
+                <a href="Ratings.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Ratings</a>
+            </div>
+            <a href="../index.html" class="bg-blue-700 rounded-lg text-white p-1">LogOut</a>
+    </div>
+  </nav>
+  <hr>
+
+  <div class="grid grid-cols-1 max-w-4xl mx-auto my-9 shadow-sm shadow-gray-500 p-14 rounded-md">
+    
+    <p class="font-bold text-2xl my-6">Rating</p>
+
+
+    <div class="flex items-center justify-between bg-white p-6 rounded-xl shadow mb-4">
+        <div>
+            <h2 class="text-lg font-semibold">Advanced Mathematics</h2>
+            <p class="text-gray-500">Dr. Smith</p>
+        </div>
+
+        <div class="flex gap-1 rating" data-course="1"></div>
+    </div>
+
+   
+    <div class="flex items-center justify-between bg-white p-6 rounded-xl shadow mb-4">
+        <div>
+            <h2 class="text-lg font-semibold">Computer Science</h2>
+            <p class="text-gray-500">Prof. Johnson</p>
+        </div>
+
+        <div class="flex gap-1 rating" data-course="2"></div>
+    </div>
+
+  
+
+</div>
+
+
+
+ <div class="grid grid-cols-1 max-w-4xl mx-auto my-9 shadow-sm shadow-gray-500  rounded-md p-14">
+    
+    <p class="font-bold text-2xl my-6">Rating Instructors</p>
+
+
+    <div class="flex items-center justify-between bg-white p-6 rounded-xl shadow mb-4">
+        <div>
+          
+            <p class="text-xl font-bold">Dr. Smith</p>
+        </div>
+
+        <div class="flex gap-1 rating" data-course="1"></div>
+    </div>
+
+   
+    <div class="flex items-center justify-between bg-white p-6 rounded-xl shadow mb-4">
+        <div>
+         
+            <p class="text-xl font-bold">Prof. Johnson</p>
+        </div>
+
+        <div class="flex gap-1 rating" data-course="2"></div>
+    </div>
+
+  
+
+</div>
+
+
+
+
+  
+  <script src="../Js/Ratings.js"></script>
+</body>
+</html>
